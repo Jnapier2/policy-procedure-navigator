@@ -40,7 +40,7 @@ The Evaluations view also includes a bounded **local performance benchmark** sho
 - Evidence-linked citations and explicit insufficient-evidence behavior.
 - Current/draft/expired/superseded authority analysis.
 - Human-review workflows for consequential recommendations.
-- PII redaction before retrieval and audit storage.
+- Redaction of common personal-information and secret patterns before retrieval and audit storage. [Security scope and limits](SECURITY_AND_LIMITATIONS.md)
 - Deterministic golden evaluations for authorization, citations, abstention, workflow routing, authority warnings, and redaction.
 - Tamper-evident hash-chained audit records.
 - Incremental document ingestion and role/corpus-scoped retrieval caching.
