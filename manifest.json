@@ -1,0 +1,15 @@
+{
+  "project": "Policy Navigator",
+  "edition": "Interactive Reviewer Edition",
+  "version": "1.0.0",
+  "entrypoint": "index.html",
+  "files_sha256": {
+    "NOTICE.txt": "9a8e4b81d04b7a48a8cfaffe54f833ab5bd7267a285260969c88b06e1f9dae05",
+    "README.md": "7bf683d55635fc4f18a2076e0b2afbae44b02c7e66ffb505544d77bdd3132ca9",
+    "app.js": "1e2970b044de6c1627006c9b161fd6b3927c5b799d43d13d7eaec7a0aa31da3f",
+    "index.html": "4c7a8f1f7b9c52baa77c9514265b32ae8e783e58b2ffcea188278650d4611d93",
+    "styles.css": "eed93f3334c4cb5d86a02d7b8113e01b8bbd4b3907bf60a178e462a12b4f2313"
+  },
+  "runtime": "Offline browser",
+  "data": "Fictional examples"
+}

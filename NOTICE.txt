@@ -1,0 +1,4 @@
+Policy Navigator Interactive Reviewer Edition 1.0.0
+Copyright (c) 2026 Gateway Information Group LLC. All rights reserved.
+
+The original demonstration and fictional policy examples are provided for technical evaluation. No license to modify or redistribute these first-party materials is granted. This archive contains no third-party runtime dependencies.

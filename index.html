@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Policy Navigator | Interactive Reviewer Edition</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <p class="eyebrow">Interactive Reviewer Edition 1.0.0</p>
+      <h1>Policy Navigator</h1>
+      <p>Follow a policy answer to its evidence, compare roles, and see what happens when the source material leaves a question open.</p>
+    </header>
+
+    <p class="notice">The questions, roles, and policy excerpts are fictional. All example material is visible in this offline edition. Roles simulate workflow decisions and provide no authentication or data protection.</p>
+    <noscript><p>Enable JavaScript to run the examples and read the fictional excerpts.</p></noscript>
+
+    <section aria-labelledby="workflow-title">
+      <h2 id="workflow-title">Review a question</h2>
+      <div class="controls">
+        <div class="field">
+          <label for="question">Question</label>
+          <select id="question">
+            <option value="vendor-intake">How does a new software vendor get approved?</option>
+            <option value="evidence-access">Who can review a vendor's security evidence?</option>
+            <option value="unsupported-retention">How long must vendor evidence be retained?</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="role">Simulated role</label>
+          <select id="role">
+            <option value="employee">Employee</option>
+            <option value="security">Security reviewer</option>
+            <option value="administrator">Administrator</option>
+          </select>
+        </div>
+        <button id="ask" type="button">Review question</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="result-title">
+      <h2 id="result-title">Decision and evidence</h2>
+      <div class="summary">
+        <p id="answer-status" role="status">Ready</p>
+        <p id="answer">Choose a question and role, then select Review question.</p>
+      </div>
+      <h3 id="citations-title">Citations</h3>
+      <p id="no-citations">Citations appear with supported answers.</p>
+      <ul id="citations" aria-labelledby="citations-title" hidden></ul>
+      <div class="controls">
+        <button id="export-report" type="button" aria-describedby="export-status" disabled>Download decision JSON</button>
+        <p id="export-status" role="status">An administrator can export a reviewed decision in this example.</p>
+      </div>
+    </section>
+
+    <section id="fictional-sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Fictional policy excerpts</h2>
+      <div id="policy-excerpts" class="columns"></div>
+    </section>
+
+    <footer>
+      <p>Copyright © 2026 Gateway Information Group LLC. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
