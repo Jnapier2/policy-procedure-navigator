@@ -10,11 +10,13 @@ Version **0.3.2** · build `PP-GKWA-0.3.2-B20260831-EXPORTENTRY1`
 
 ## Explore the reviewer demo
 
-Download and extract the ZIP from the [0.4.1 offline reviewer demo](https://github.com/Jnapier2/policy-procedure-navigator/releases/tag/v0.4.1-reviewer-demo), then open `index.html`. Follow a cited answer, compare what two fictional roles can see, and inspect the support export results.
+Download the [Policy Navigator Interactive Reviewer Edition 1.0.0 ZIP](https://github.com/Jnapier2/policy-procedure-navigator/releases/download/reviewer-edition-v1.0.0/Policy-Navigator-Interactive-Reviewer-Edition-1.0.0.zip), extract it, and open `index.html` on Windows. Follow citations to fictional policies, compare simulated role outcomes, and download a decision as JSON. The edition runs offline with bundled examples. [Release notes and checksum](https://github.com/Jnapier2/policy-procedure-navigator/releases/tag/reviewer-edition-v1.0.0)
+
+[Captured 0.4.1 reviewer reports](https://github.com/Jnapier2/policy-procedure-navigator/releases/tag/v0.4.1-reviewer-demo)
 
 **For portfolio review, use the offline demo above.**
 
-**Check SQLite before starting the runnable edition.** Use the same Python interpreter that launches the app.
+**Check SQLite before starting the historical 0.3.2 source application.** Use the same Python interpreter that launches the app.
 
 ```powershell
 python -c "import sqlite3; print(sqlite3.sqlite_version)"
